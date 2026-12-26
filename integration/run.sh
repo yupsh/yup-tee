@@ -7,7 +7,7 @@
 # byte-identical between the two.
 #
 # parity LABEL ARGS...  — split into the yup-* and gnu-* file paths internally.
-set -eu
+set -o errexit -o nounset
 
 fails=0
 sample='alpha
